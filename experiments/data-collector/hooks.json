@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "./hooks/session-start.sh"
+      }
+    ],
+    "sessionEnd": [
+      {
+        "command": "./hooks/session-end.sh"
+      }
+    ],
+    "beforeReadFile": [
+      {
+        "command": "./hooks/before-read-file.sh"
+      }
+    ],
+    "afterFileEdit": [
+      {
+        "command": "./hooks/after-file-edit.sh"
+      }
+    ],
+    "beforeSubmitPrompt": [
+      {
+        "command": "./hooks/before-submit-prompt.sh"
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": "./hooks/after-agent-response.sh"
+      }
+    ],
+    "stop": [
+      {
+        "command": "./hooks/stop.sh"
+      }
+    ]
+  }
+}

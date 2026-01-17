@@ -1,0 +1,29 @@
+{
+  "name": "cursor-on-rails",
+  "version": "0.1.0",
+  "description": "Intelligent token usage tracking and cost optimization for Cursor AI agents",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gtarpenning/cursor-on-rails.git"
+  },
+  "keywords": [
+    "cursor",
+    "ai",
+    "tokens",
+    "cost",
+    "optimization",
+    "budget",
+    "vscode",
+    "extension"
+  ],
+  "author": "Griffin Tarpenning",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/gtarpenning/cursor-on-rails/issues"
+  },
+  "homepage": "https://github.com/gtarpenning/cursor-on-rails#readme"
+}
